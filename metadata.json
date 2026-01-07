@@ -1,0 +1,5 @@
+{
+  "name": "Neon Racer: Endless Drive",
+  "description": "A high-octane 2D top-down endless racer where you dodge traffic and collect coins to reach the highest score. Features procedural audio and responsive touch controls.",
+  "requestFramePermissions": []
+}
